@@ -1,6 +1,6 @@
 {
 	"name": "loginhop",
-	"version": "0.0.0",
+	"version": "0.1.0",
 	"type": "module",
 	"license": "MIT",
 	"files": ["dist"],
@@ -18,5 +18,12 @@
 	},
 	"scripts": {
 		"build": "tsup src/index.ts --format esm,cjs --dts --clean --minify"
-	}
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/HakkanShah/loginhop.git",
+		"directory": "packages/core"
+	},
+	"engines": { "node": ">=20.19.0" },
+	"description": "In-app browser detection and sign-in capabilities."
 }
