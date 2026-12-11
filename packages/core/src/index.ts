@@ -78,3 +78,4 @@ export function detect(input?: { userAgent: string }): Environment {
 		signals,
 	};
 }
+export { capabilities, type Method } from "./rules";
