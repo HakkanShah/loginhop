@@ -1,5 +1,6 @@
 export default {
 	devIndicators: false,
-	experimental: { cpus: 2 },
+	agentRules: false,
+	experimental: { cpus: 2, agentUpgrade: false },
 	serverExternalPackages: ["better-sqlite3"],
 };
