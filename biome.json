@@ -1,0 +1,1 @@
+{ "files": { "ignore": ["**/dist/**", "**/.next/**", "pnpm-lock.yaml"] } }
