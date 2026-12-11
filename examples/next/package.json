@@ -2,7 +2,10 @@
 	"name": "loginhop-example",
 	"private": true,
 	"type": "module",
-	"scripts": { "dev": "next dev --webpack", "build": "next build --webpack" },
+	"scripts": {
+		"dev": "next dev --webpack",
+		"build": "next build --webpack"
+	},
 	"dependencies": {
 		"loginhop": "workspace:*",
 		"@loginhop/better-auth": "workspace:*",
