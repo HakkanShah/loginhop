@@ -1,0 +1,142 @@
+[
+	{
+		"app": "instagram",
+		"os": "ios",
+		"userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_2_1 like Mac OS X) AppleWebKit/602.4.6 (KHTML, like Gecko) Mobile/14D27 Instagram 10.21.0 (iPhone7,2; iOS 10_2_1; zh-Hant_JP; zh-Hant-JP; scale=2.00; gamut=normal; 750x1334)",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "facebook",
+		"os": "ios",
+		"userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_2_1 like Mac OS X) AppleWebKit/602.4.6 (KHTML, like Gecko) Mobile/14D27 {useragents: [FBAN/FBIOS;FBAV/93.0.0.49.65;FBBV/58440824;FBDV/iPhone7,2;FBMD/iPhone;FBSN/iOS;FBSV/10.2.1;FBSS/2;FBCR/&#20013-&#33775-&#38651-&#20449-;FBID/phone;FBLC/zh_TW;FBOP/5;FBRV/0]",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "tiktok",
+		"os": "ios",
+		"userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 BytedanceWebview/d8a21c6 musical_ly_33.2.1 JsSdk/2.0 NetType/WIFI Channel/App Store ByteLocale/en Region/US FalconTag/BDB55B46-0286-4504-847E-C8300CB9F79D",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "linkedin",
+		"os": "ios",
+		"userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 {useragents: [LinkedInApp]/9.30.1753",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "x",
+		"os": "ios",
+		"userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_2_1 like Mac OS X) AppleWebKit/602.3.12 (KHTML, like Gecko) Mobile/14D27 Twitter for iPhone",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "snapchat",
+		"os": "ios",
+		"userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Snapchat/12.72.0.39 (like Safari/8617.2.4.10.8, panda)",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "line",
+		"os": "ios",
+		"userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_2_1 like Mac OS X) AppleWebKit/602.4.6 (KHTML, like Gecko) Mobile/14D27 Safari Line/7.3.2",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "wechat",
+		"os": "ios",
+		"userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 10_2_1 like Mac OS X) AppleWebKit/602.4.6 (KHTML, like Gecko) Mobile/14D27 MicroMessenger/6.5.8 NetType/WIFI Language/zh_CN",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "telegram",
+		"os": "ios",
+		"userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/22B5045g Safari/604.1",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "instagram",
+		"os": "android",
+		"userAgent": "Mozilla/5.0 (Linux; Android 6.0.1; D6653 Build/23.5.A.0.575; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/58.0.3029.83 Mobile Safari/537.36 Instagram 10.21.0 Android (23/6.0.1; 480dpi; 1080x1776; Sony; D6653; D6653; qcom; zh_TW)",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "facebook",
+		"os": "android",
+		"userAgent": "Mozilla/5.0 (Linux; Android 6.0.1; D6653 Build/23.5.A.0.575; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/58.0.3029.83 Mobile Safari/537.36 {useragents: [FB_IAB/FB4A;FBAV/124.0.0.22.66;]",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "tiktok",
+		"os": "android",
+		"userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 8 Build/UQ1A.240105.004; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/121.0.6167.143 Mobile Safari/537.36 musical_ly_2023303040 JsSdk/1.0 NetType/WIFI Channel/googleplay AppName/musical_ly app_version/33.3.4 ByteLocale/en ByteFullLocale/en Region/US AppId/1233 Spark/1.5.0.5-alpha.2 AppVersion/33.3.4 BytedanceWebview/d8a21c6",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "line",
+		"os": "android",
+		"userAgent": "Mozilla/5.0 (Linux; Android 6.0.1; D6653 Build/23.5.A.0.575; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/58.0.3029.83 Mobile Safari/537.36 Line/7.4.0/IAB",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "wechat",
+		"os": "android",
+		"userAgent": "Mozilla/5.0 (Linux; Android 6.0.1; D6653 Build/23.5.A.0.575; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/58.0.3029.83 Mobile Safari/537.36 MicroMessenger/6.5.7.1041 NetType/WIFI Language/zh_TW",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "telegram",
+		"os": "android",
+		"userAgent": "Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.6668.100 Mobile Safari/537.36",
+		"date": "2026-12-11",
+		"source": "https://github.com/shalanah/inapp-spy/blob/main/src/tests/mobile.ts"
+	},
+	{
+		"app": "linkedin",
+		"os": "android",
+		"userAgent": "Android; wv) LinkedInApp",
+		"date": "2026-12-11",
+		"source": "Synthetic marker regression fixture. Device validation tracked in issue #7."
+	},
+	{
+		"app": "x",
+		"os": "android",
+		"userAgent": "Android; wv) Twitter",
+		"date": "2026-12-11",
+		"source": "Synthetic marker regression fixture. Device validation tracked in issue #7."
+	},
+	{
+		"app": "snapchat",
+		"os": "android",
+		"userAgent": "Android; wv) snapchat",
+		"date": "2026-12-11",
+		"source": "Synthetic marker regression fixture. Device validation tracked in issue #7."
+	},
+	{
+		"app": "gmail",
+		"os": "ios",
+		"userAgent": "iPhone AppleWebKit Mobile/1 Gmail/1",
+		"date": "2026-12-11",
+		"source": "Synthetic marker regression fixture. Device validation tracked in issue #7."
+	},
+	{
+		"app": "gmail",
+		"os": "android",
+		"userAgent": "Android; wv) Gmail/1",
+		"date": "2026-12-11",
+		"source": "Synthetic marker regression fixture. Device validation tracked in issue #7."
+	}
+]
