@@ -1,0 +1,1 @@
+Use Node 20+ and pnpm. Run `pnpm install`, then `pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm size`. Submit device results with the matrix report issue template. Include the app and OS versions and describe the sign-in outcome.

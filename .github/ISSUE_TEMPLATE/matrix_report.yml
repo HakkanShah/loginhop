@@ -1,0 +1,9 @@
+name: matrix report
+description: Report observed behavior
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: App, device, OS versions, sign-in method, steps and outcome
+    validations:
+      required: true
