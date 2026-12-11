@@ -1,0 +1,109 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"type": "array",
+	"items": {
+		"type": "object",
+		"required": [
+			"id",
+			"app",
+			"appVersion",
+			"os",
+			"osVersion",
+			"device",
+			"method",
+			"result",
+			"notes",
+			"testedBy",
+			"testedOn"
+		],
+		"additionalProperties": false,
+		"properties": {
+			"id": {
+				"type": "string",
+				"pattern": "^[a-zA-Z0-9-]+$"
+			},
+			"app": {
+				"enum": [
+					"instagram",
+					"facebook",
+					"tiktok",
+					"linkedin",
+					"x",
+					"snapchat",
+					"telegram",
+					"gmail",
+					"line",
+					"wechat",
+					"other"
+				]
+			},
+			"appVersion": {
+				"type": ["string", "null"]
+			},
+			"os": {
+				"enum": ["ios", "android", "other"]
+			},
+			"osVersion": {
+				"type": ["string", "null"]
+			},
+			"device": {
+				"type": ["string", "null"]
+			},
+			"method": {
+				"enum": [
+					"google",
+					"apple",
+					"github",
+					"magicLink",
+					"emailOtp",
+					"passkey",
+					"hop"
+				]
+			},
+			"result": {
+				"enum": ["works", "broken", "unknown", "untested"]
+			},
+			"notes": {
+				"type": "string"
+			},
+			"testedBy": {
+				"type": ["string", "null"]
+			},
+			"testedOn": {
+				"type": ["string", "null"],
+				"format": "date"
+			}
+		},
+		"if": {
+			"properties": {
+				"result": {
+					"enum": ["works", "broken", "unknown"]
+				}
+			}
+		},
+		"then": {
+			"properties": {
+				"appVersion": {
+					"type": "string",
+					"minLength": 1
+				},
+				"osVersion": {
+					"type": "string",
+					"minLength": 1
+				},
+				"device": {
+					"type": "string",
+					"minLength": 1
+				},
+				"testedOn": {
+					"type": "string",
+					"minLength": 1
+				},
+				"testedBy": {
+					"type": "string",
+					"minLength": 1
+				}
+			}
+		}
+	}
+}

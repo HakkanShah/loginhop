@@ -12,13 +12,18 @@
 		"lint": "biome check .",
 		"typecheck": "tsc --noEmit",
 		"size": "node scripts/size.mjs",
-		"demo": "pnpm --filter loginhop --filter @loginhop/better-auth build && pnpm --filter loginhop-example dev"
+		"demo": "pnpm --filter loginhop --filter @loginhop/better-auth build && pnpm --filter loginhop-example dev",
+		"matrix:docs": "tsx scripts/build-matrix-docs.ts",
+		"matrix:check": "pnpm matrix:docs && git diff --exit-code -- docs/matrix.md"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "1.9.4",
 		"@changesets/cli": "^2.29.0",
 		"@types/node": "^20",
+		"ajv": "^8.20.0",
+		"ajv-formats": "^3.0.1",
 		"tsup": "^8.5.0",
+		"tsx": "^4.23.15",
 		"typescript": "~5.9.3",
 		"vitest": "^3.2.6"
 	}
