@@ -1,7 +1,7 @@
 import { createHash, randomBytes } from "node:crypto";
-import { DatabaseSync } from "node:sqlite";
 import { betterAuth } from "better-auth";
 import { getMigrations } from "better-auth/db/migration";
+import DatabaseSync from "better-sqlite3";
 import { expect, it } from "vitest";
 import { hopPlugin } from "../src";
 async function setup(rate = false, signInApprover = true) {
@@ -117,4 +117,28 @@ it("rate limits repeated starts and polls", async () => {
 	expect((await call("start", { email: "more@example.org" })).status).toBe(429);
 	for (let i = 0; i < 30; i++) await call("poll", value);
 	expect((await call("poll", value)).status).toBe(429);
+});
+it("requires fresh email approval when the polling credential was lost", async () => {
+	const { call, start } = await setup();
+	const { approval, value } = await start();
+	await call("approve", approval);
+	const email = "test@example.org";
+	expect((await call("start", { email, resumeCode: "00-00" })).status).toBe(
+		400,
+	);
+	const replacement = await (
+		await call("start", { email, resumeCode: value.code })
+	).json();
+	expect(replacement.pollSecret).not.toBe(value.pollSecret);
+	expect((await (await call("poll", replacement)).json()).status).toBe(
+		"pending",
+	);
+	expect(
+		(
+			await call("poll", {
+				hopId: value.hopId,
+				pollSecret: replacement.pollSecret,
+			})
+		).status,
+	).toBe(400);
 });

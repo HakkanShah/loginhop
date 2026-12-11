@@ -8,5 +8,6 @@
 		"skipLibCheck": true,
 		"resolveJsonModule": true
 	},
-	"include": ["packages", "scripts"]
+	"include": ["packages", "scripts"],
+	"exclude": ["**/node_modules", "**/dist", "**/.next"]
 }
