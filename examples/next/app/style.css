@@ -1,0 +1,60 @@
+:root {
+	font-family: "Inter", system-ui, sans-serif;
+	color: #19322d;
+	background: #f3f6f1;
+}
+body {
+	margin: 0;
+}
+header {
+	padding: 1.3rem 6vw;
+	border-bottom: 1px solid #bbc9bf;
+	font-size: 1.2rem;
+	font-weight: 700;
+	display: flex;
+	justify-content: space-between;
+}
+a {
+	color: #246050;
+	font-size: .95rem;
+}
+main {
+	max-width: 38rem;
+	margin: 10vh auto;
+	padding: 0 1.5rem;
+}
+h1 {
+	font-size: clamp(2rem, 6vw, 4rem);
+	letter-spacing: -.055em;
+	line-height: 1.05;
+}
+label {
+	display: grid;
+	gap: .5rem;
+	margin: 1.3rem 0;
+}
+input,
+button {
+	font: inherit;
+	border-radius: .4rem;
+	padding: .8rem 1rem;
+}
+input {
+	border: 1px solid #87998b;
+}
+button {
+	background: #205848;
+	color: white;
+	border: 0;
+	cursor: pointer;
+}
+strong {
+	font-family: monospace;
+	font-size: 1.55rem;
+}
+pre {
+	overflow: auto;
+}
+summary {
+	cursor: pointer;
+}
